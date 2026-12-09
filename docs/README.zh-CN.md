@@ -13,6 +13,8 @@
   <a href="https://needlevox.hooosberg.com/zh">中文官网</a> ·
   <a href="https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg">下载 v0.5.0（3.7 MB 苹果公证 DMG）</a> ·
   <a href="https://needlevox.hooosberg.com/zh/pricing">早鸟买断 $24.99</a> ·
+  <a href="https://github.com/hooosberg/SOP.md">SOP.md 理论地基</a> ·
+  <a href="https://github.com/hooosberg/tedcub">Tedcub</a> ·
   <a href="../README.md">English</a>
 </p>
 
@@ -27,6 +29,33 @@
 - **毫秒级本地口语清洗**：本地零延迟过滤废话、语气词、结巴重复与个人口头禅，并实时执行多对一专业术语纠偏。
 - **三库分离惰性长期记忆（不塞本地大模型、不收月费）**：按语种在本地明文沉淀三个文件——`raw_corpus.txt`（原始语料）、`negative_corpus.json`（负向去杂规则）、`positive_corpus.json`（正向多对一专词映射），内置热度时间衰变分级与最近 20 版自动历史备份。每用一两周点一下**「复制 AI 优化提示词」**发给手边的 AI 智能体（Claude Code / Codex / Antigravity / Cursor），它直接原地帮你升级词库、软件热加载生效，越用越懂你的口音与专业黑话。
 - **100% 离线隐私优先**：绝不保存录音文件、绝不上传云端、无需注册登录。内置 **10 种界面语言**与 **14 种独立离线语音包**。
+
+---
+
+## 基于 SOP.md 长期记忆哲学打造 · 理论地基与兄弟应用
+
+为什么 **轻声说 NeedleVox** 不塞 2 GB 本地大模型，只靠 **4.7 MB** 就能让个人词库越用越准？核心秘密在于它的**三库分离惰性长期记忆**直接脱胎于 **[SOP.md](https://github.com/hooosberg/SOP.md)** 的架构哲学——用人类可读的纯文本外置记忆、靠热/温/冷时间衰变过滤噪声，并按需交由你手边的外部 AI 代理原地进化。点击下方图标，直达这套长期记忆的理论源头与同源桌面工作台：
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/hooosberg/SOP.md">
+        <img src="https://raw.githubusercontent.com/hooosberg/SOP.md/main/docs/assets/sop-md-icon.svg" alt="SOP.md 图标" width="72" height="72" />
+      </a><br />
+      <strong><a href="https://github.com/hooosberg/SOP.md">SOP.md</a></strong><br />
+      <sub>理论地基与开源协议</sub><br /><br />
+      <sub>NeedleVox 三库分离惰性记忆背后的理论母体——面向 AI 智能体的纯文本工作流契约、半衰期时间衰减路由（<code>trails.log</code>）与跨会话长期记忆规范。</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/hooosberg/tedcub">
+        <img src="https://raw.githubusercontent.com/hooosberg/tedcub/main/docs/assets/tedcub-icon.png" alt="Tedcub 图标" width="72" height="72" />
+      </a><br />
+      <strong><a href="https://github.com/hooosberg/tedcub">Tedcub</a></strong><br />
+      <sub>同源开源应用 · 桌面聊天操作系统</sub><br /><br />
+      <sub>同样基于 <code>SOP.md</code> 理论落地的本地优先桌面端——将分段长记忆、多角色群聊任务脑图与 10 秒零配置对接已有 AI 融为一体（正好可直接搭配完成 NeedleVox 的语料库 AI 进化）。</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 

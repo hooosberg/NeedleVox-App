@@ -13,6 +13,8 @@
   <a href="https://needlevox.hooosberg.com/">Official Website</a> ·
   <a href="https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg">Download v0.5.0 (3.7 MB Notarized DMG)</a> ·
   <a href="https://needlevox.hooosberg.com/pricing">Early Bird Lifetime ($24.99)</a> ·
+  <a href="https://github.com/hooosberg/SOP.md">SOP.md Theory</a> ·
+  <a href="https://github.com/hooosberg/tedcub">Tedcub</a> ·
   <a href="docs/README.zh-CN.md">简体中文</a>
 </p>
 
@@ -27,6 +29,33 @@ Heavy local Whisper/LLM wrappers burn 1–3 GB of RAM and stall right when your 
 - **Millisecond Real-Time Speech Cleaning:** Strips filler words, hesitations, stutters, and personal verbal tics while applying your multi-to-one technical vocabulary corrections instantaneously with zero network round-trips.
 - **Lazy 3-Corpus Slime-Mold Memory (Zero Built-In LLM Bloat):** Instead of embedding a heavy local model or charging monthly API fees, NeedleVox stores three plain-text local files per language (`raw_corpus.txt`, `negative_corpus.json`, `positive_corpus.json`) with automatic hot/warm/cold hit-decay scoring and 20-version history backups. Every couple of weeks, click **Copy AI Optimization Prompt** and paste it into your existing AI agent (Claude Code, Codex, Antigravity, Cursor)—your agent refines your rules directly on disk, and NeedleVox hot-reloads instantly.
 - **100% Offline & Privacy-First:** No audio saved, no cloud uploads, no account required. Supports **10 UI languages** and **14 isolated offline voice packs**.
+
+---
+
+## Powered by SOP.md Long-Term Memory · Companion Ecosystem
+
+How does NeedleVox evolve your personal technical vocabulary in **4.7 MB** without bundling a 2 GB local LLM? Its **Lazy 3-Corpus Slime-Mold Memory** is a direct real-world implementation of **[SOP.md](https://github.com/hooosberg/SOP.md)** — storing memory as inspectable plain-text files on disk, pruning stale noise through time-decay scoring, and letting your existing AI agent refine rules on demand. Click an icon below to visit the theoretical foundation or its sibling desktop workbench:
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/hooosberg/SOP.md">
+        <img src="https://raw.githubusercontent.com/hooosberg/SOP.md/main/docs/assets/sop-md-icon.svg" alt="SOP.md" width="72" height="72" />
+      </a><br />
+      <strong><a href="https://github.com/hooosberg/SOP.md">SOP.md</a></strong><br />
+      <sub>Theoretical Foundation &amp; Open Spec</sub><br /><br />
+      <sub>The plain-text workflow contract and bounded time-decaying routing specification (<code>trails.log</code> + <code>run.yaml</code>) that inspired NeedleVox's lightweight long-term memory design.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/hooosberg/tedcub">
+        <img src="https://raw.githubusercontent.com/hooosberg/tedcub/main/docs/assets/tedcub-icon.png" alt="Tedcub" width="72" height="72" />
+      </a><br />
+      <strong><a href="https://github.com/hooosberg/tedcub">Tedcub</a></strong><br />
+      <sub>Sibling Open-Source App · Desktop Chat OS</sub><br /><br />
+      <sub>Another app built on the same <code>SOP.md</code> philosophy — a local-first, 10-second BYO-AI desktop workbench with multi-agent task mindmaps and segmented long-term memory (pairs cleanly with NeedleVox's AI corpus optimization workflow).</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
