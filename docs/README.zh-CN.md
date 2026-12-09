@@ -1,0 +1,80 @@
+<p align="center">
+  <img src="../assets/app-icon.png" alt="轻声说 NeedleVox 图标" width="128" />
+</p>
+
+<h1 align="center">轻声说 NeedleVox</h1>
+
+<p align="center">
+  <strong>专为 Vibe Coding 打造的 4.7 MB 原生离线 Mac 语音输入工具</strong><br />
+  直连苹果端侧神经语音引擎 · 1 秒液态玻璃实时预览 · 三库分离惰性长期记忆 · 一次买断无订阅
+</p>
+
+<p align="center">
+  <a href="https://needlevox.hooosberg.com/zh">中文官网</a> ·
+  <a href="https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg">下载 v0.5.0（3.7 MB 苹果公证 DMG）</a> ·
+  <a href="https://needlevox.hooosberg.com/zh/pricing">早鸟买断 $24.99</a> ·
+  <a href="../README.md">English</a>
+</p>
+
+---
+
+**轻声说 NeedleVox** 是一款仅 **4.7 MB**（公证安装包 **3.7 MB**、常驻内存仅 **~20 MB**）的原生 Swift macOS 离线语音输入软件，专为 Apple Silicon（M1/M2/M3/M4）开发者与高频 AI 编程（Vibe Coding）人群打造。
+
+传统本地 AI 语音软件动辄吞掉 1–3 GB 内存与十几个 GB 历史缓存，在写代码、跑编译、开 AI 代理时越用越卡；苹果自带听写虽然省内存，却会留下一堆“呃、嗯、那个”、结巴重复与认错的技术术语。**轻声说 NeedleVox 在体积、速度与准确率之间给出了极简平衡解**：
+
+- **零内置模型包袱（4.7 MB 体积 · ~20 MB 内存）**：直接调用苹果端侧神经语音架构，不跟 IDE、Docker 和本地开发服务抢占一丁点内存。
+- **1 秒底部液态玻璃实时滚动预览 + 松手整段干净上屏**：按住快捷键（默认 `左 ⌥ Option`，双击支持免提连说）说话，底部深色液态玻璃胶囊 1 秒内实时滚动展示清洗后的最新文字，松手后整段一次性干净粘贴到任意输入框，且不污染系统剪贴板历史。
+- **毫秒级本地口语清洗**：本地零延迟过滤废话、语气词、结巴重复与个人口头禅，并实时执行多对一专业术语纠偏。
+- **三库分离惰性长期记忆（不塞本地大模型、不收月费）**：按语种在本地明文沉淀三个文件——`raw_corpus.txt`（原始语料）、`negative_corpus.json`（负向去杂规则）、`positive_corpus.json`（正向多对一专词映射），内置热度时间衰变分级与最近 20 版自动历史备份。每用一两周点一下**「复制 AI 优化提示词」**发给手边的 AI 智能体（Claude Code / Codex / Antigravity / Cursor），它直接原地帮你升级词库、软件热加载生效，越用越懂你的口音与专业黑话。
+- **100% 离线隐私优先**：绝不保存录音文件、绝不上传云端、无需注册登录。内置 **10 种界面语言**与 **14 种独立离线语音包**。
+
+---
+
+## 核心横向对比
+
+| 维度 | 苹果原生听写 | 重型本地 AI 语音软件（Whisper / Electron） | 云端订阅制语音输入 | **轻声说 NeedleVox（原生 Swift）** |
+|---|---|---|---|---|
+| **安装包与磁盘占用** | 系统内置 | 100 MB – 2+ GB（录音缓存易膨胀至十几 GB） | 150 MB+ | **4.7 MB（DMG 仅 3.7 MB）** |
+| **常驻运行内存** | 极低 | 1 GB – 3+ GB（与开发环境抢内存） | 300 MB – 1 GB | **~20 MB** |
+| **隐私与离线能力** | 部分依赖网络 | 本地但重度占盘 | 音频上传云端 | **100% 本地离线 · 零录音留存** |
+| **口语去废话与纠偏** | 无 | 本地大模型二次整理（慢且发热） | 云端 LLM（有网络延迟） | **< 1 毫秒本地规则引擎** |
+| **个人词库进化** | 无 | 手动维护或付费云同步 | 绑定云端订阅 | **三库分离惰性记忆 + 外部 AI 代理直改** |
+| **收费模式** | 免费 | $8–$15/月 或 $150–$250 | 永久月付订阅 | **30 天完整免费试用 · 早鸟 $24.99 买断** |
+
+---
+
+## 定价与 30 天完整免费试用
+
+每个下载版本都自带 **30 天全功能离线免费试用**——免注册、免绑卡、无任何功能阉割：
+
+| 方案 | 价格 | 设备授权 | 授权权益 |
+|---|---|---|---|
+| **免费试用** | **$0 / 30 天** | 1 台 Mac | 全部功能离线完整体验 |
+| **个人专业版（永久买断）** | **早鸟 $24.99** *（原价 $49）* | 最多 **3 台 Mac** | 一次买断永久使用 · 离线 Ed25519 验签 · 14 天无理由全额退款 |
+| **团队 / 工作室版（永久买断）** | **早鸟 $69** *（原价 $129）* | 最多 **10 台 Mac** | 一次买断永久使用 · 团队与商业席位 · 14 天无理由全额退款 |
+
+---
+
+## 下载与校验（`v0.5.0` · Build `6`）
+
+- **系统要求**：macOS 26.0+（Apple Silicon M1 / M2 / M3 / M4）
+- **官网高速直链**：[https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg](https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg)
+- **GitHub Release 镜像**：[Releases v0.5.0](https://github.com/hooosberg/NeedleVox-App/releases/latest)
+- **签名与公证**：已通过 Apple Developer ID（Hooosberg Studio）签名及苹果官方 Notary 公证装订
+- **SHA-256（`NeedleVox-0.5.0-6.dmg` · `3,900,340` 字节 / `3.72 MB`）**：
+  ```text
+  39b8de86445c7345e5f4669efce2aa2ebd984d7ae95ec7fcf10330a314cdc7bf
+  ```
+
+---
+
+## 快速链接
+
+- **中文官网**：[https://needlevox.hooosberg.com/zh](https://needlevox.hooosberg.com/zh)
+- **早鸟买断与激活码找回**：[https://needlevox.hooosberg.com/zh/pricing](https://needlevox.hooosberg.com/zh/pricing)
+- **使用说明与 AI 语料库进化教程**：[https://needlevox.hooosberg.com/zh/guide](https://needlevox.hooosberg.com/zh/guide)
+- **隐私政策**：[https://needlevox.hooosberg.com/zh/privacy](https://needlevox.hooosberg.com/zh/privacy)
+- **问题反馈**：[GitHub Issues](https://github.com/hooosberg/NeedleVox-App/issues)
+- **售后邮箱**：`support@hooosberg.com`
+
+> *说明：本仓库仅用于托管公开文档、问题反馈与官方公证安装包。轻声说 NeedleVox 客户端源码为商业闭源软件，不包含在本仓库中。*
