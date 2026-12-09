@@ -32,33 +32,6 @@
 
 ---
 
-## 基于 SOP.md 长期记忆哲学打造 · 理论地基与兄弟应用
-
-为什么 **轻声说 NeedleVox** 不塞 2 GB 本地大模型，只靠 **4.7 MB** 就能让个人词库越用越准？核心秘密在于它的**三库分离惰性长期记忆**直接脱胎于 **[SOP.md](https://github.com/hooosberg/SOP.md)** 的架构哲学——用人类可读的纯文本外置记忆、靠热/温/冷时间衰变过滤噪声，并按需交由你手边的外部 AI 代理原地进化。点击下方图标，直达这套长期记忆的理论源头与同源桌面工作台：
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/hooosberg/SOP.md">
-        <img src="https://raw.githubusercontent.com/hooosberg/SOP.md/main/docs/assets/sop-md-icon.svg" alt="SOP.md 图标" width="72" height="72" />
-      </a><br />
-      <strong><a href="https://github.com/hooosberg/SOP.md">SOP.md</a></strong><br />
-      <sub>理论地基与开源协议</sub><br /><br />
-      <sub>NeedleVox 三库分离惰性记忆背后的理论母体——面向 AI 智能体的纯文本工作流契约、半衰期时间衰减路由（<code>trails.log</code>）与跨会话长期记忆规范。</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/hooosberg/tedcub">
-        <img src="https://raw.githubusercontent.com/hooosberg/tedcub/main/docs/assets/tedcub-icon.png" alt="Tedcub 图标" width="72" height="72" />
-      </a><br />
-      <strong><a href="https://github.com/hooosberg/tedcub">Tedcub</a></strong><br />
-      <sub>同源开源应用 · 桌面聊天操作系统</sub><br /><br />
-      <sub>同样基于 <code>SOP.md</code> 理论落地的本地优先桌面端——将分段长记忆、多角色群聊任务脑图与 10 秒零配置对接已有 AI 融为一体（正好可直接搭配完成 NeedleVox 的语料库 AI 进化）。</sub>
-    </td>
-  </tr>
-</table>
-
----
-
 ## 核心横向对比
 
 | 维度 | 苹果原生听写 | 重型本地 AI 语音软件（Whisper / Electron） | 云端订阅制语音输入 | **轻声说 NeedleVox（原生 Swift）** |
@@ -94,6 +67,33 @@
   ```text
   39b8de86445c7345e5f4669efce2aa2ebd984d7ae95ec7fcf10330a314cdc7bf
   ```
+
+---
+
+## 基于 SOP.md 长期记忆哲学打造 · 理论地基与兄弟应用
+
+为什么 **轻声说 NeedleVox** 不塞 2 GB 本地大模型，只靠 **4.7 MB** 就能让个人词库越用越准？核心秘密在于它的**三库分离惰性长期记忆**直接脱胎于 **[SOP.md](https://github.com/hooosberg/SOP.md)** 的架构哲学——用人类可读的纯文本外置记忆、靠热/温/冷时间衰变过滤噪声，并按需交由你手边的外部 AI 代理原地进化。点击下方图标，直达这套长期记忆的理论源头与同源桌面工作台：
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/hooosberg/SOP.md">
+        <img src="https://raw.githubusercontent.com/hooosberg/SOP.md/main/docs/assets/sop-md-icon.svg" alt="SOP.md 图标" width="72" height="72" />
+      </a><br />
+      <strong><a href="https://github.com/hooosberg/SOP.md">SOP.md</a></strong><br />
+      <sub>理论地基与开源协议</sub><br /><br />
+      <sub>NeedleVox 三库分离惰性记忆背后的理论母体——面向 AI 智能体的纯文本工作流契约、半衰期时间衰减路由（<code>trails.log</code>）与跨会话长期记忆规范。</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/hooosberg/tedcub">
+        <img src="https://raw.githubusercontent.com/hooosberg/tedcub/main/docs/assets/tedcub-icon.png" alt="Tedcub 图标" width="72" height="72" />
+      </a><br />
+      <strong><a href="https://github.com/hooosberg/tedcub">Tedcub</a></strong><br />
+      <sub>同源开源应用 · 桌面聊天操作系统</sub><br /><br />
+      <sub>同样基于 <code>SOP.md</code> 理论落地的本地优先桌面端——将分段长记忆、多角色群聊任务脑图与 10 秒零配置对接已有 AI 融为一体（正好可直接搭配完成 NeedleVox 的语料库 AI 进化）。</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 

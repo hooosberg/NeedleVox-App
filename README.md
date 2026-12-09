@@ -32,33 +32,6 @@ Heavy local Whisper/LLM wrappers burn 1–3 GB of RAM and stall right when your 
 
 ---
 
-## Powered by SOP.md Long-Term Memory · Companion Ecosystem
-
-How does NeedleVox evolve your personal technical vocabulary in **4.7 MB** without bundling a 2 GB local LLM? Its **Lazy 3-Corpus Slime-Mold Memory** is a direct real-world implementation of **[SOP.md](https://github.com/hooosberg/SOP.md)** — storing memory as inspectable plain-text files on disk, pruning stale noise through time-decay scoring, and letting your existing AI agent refine rules on demand. Click an icon below to visit the theoretical foundation or its sibling desktop workbench:
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/hooosberg/SOP.md">
-        <img src="https://raw.githubusercontent.com/hooosberg/SOP.md/main/docs/assets/sop-md-icon.svg" alt="SOP.md" width="72" height="72" />
-      </a><br />
-      <strong><a href="https://github.com/hooosberg/SOP.md">SOP.md</a></strong><br />
-      <sub>Theoretical Foundation &amp; Open Spec</sub><br /><br />
-      <sub>The plain-text workflow contract and bounded time-decaying routing specification (<code>trails.log</code> + <code>run.yaml</code>) that inspired NeedleVox's lightweight long-term memory design.</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/hooosberg/tedcub">
-        <img src="https://raw.githubusercontent.com/hooosberg/tedcub/main/docs/assets/tedcub-icon.png" alt="Tedcub" width="72" height="72" />
-      </a><br />
-      <strong><a href="https://github.com/hooosberg/tedcub">Tedcub</a></strong><br />
-      <sub>Sibling Open-Source App · Desktop Chat OS</sub><br /><br />
-      <sub>Another app built on the same <code>SOP.md</code> philosophy — a local-first, 10-second BYO-AI desktop workbench with multi-agent task mindmaps and segmented long-term memory (pairs cleanly with NeedleVox's AI corpus optimization workflow).</sub>
-    </td>
-  </tr>
-</table>
-
----
-
 ## Comparison: NeedleVox vs. Heavy Local AI Dictation & Built-in macOS
 
 | Dimension | macOS Built-in Dictation | Heavy Local AI Wrappers (Whisper / Electron) | Cloud Voice Subscription Tools | **NeedleVox (Native Swift)** |
@@ -94,6 +67,33 @@ Every download includes a **complete 30-day offline free trial**—no credit car
   ```text
   39b8de86445c7345e5f4669efce2aa2ebd984d7ae95ec7fcf10330a314cdc7bf
   ```
+
+---
+
+## Powered by SOP.md Long-Term Memory · Companion Ecosystem
+
+How does NeedleVox evolve your personal technical vocabulary in **4.7 MB** without bundling a 2 GB local LLM? Its **Lazy 3-Corpus Slime-Mold Memory** is a direct real-world implementation of **[SOP.md](https://github.com/hooosberg/SOP.md)** — storing memory as inspectable plain-text files on disk, pruning stale noise through time-decay scoring, and letting your existing AI agent refine rules on demand. Click an icon below to visit the theoretical foundation or its sibling desktop workbench:
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/hooosberg/SOP.md">
+        <img src="https://raw.githubusercontent.com/hooosberg/SOP.md/main/docs/assets/sop-md-icon.svg" alt="SOP.md" width="72" height="72" />
+      </a><br />
+      <strong><a href="https://github.com/hooosberg/SOP.md">SOP.md</a></strong><br />
+      <sub>Theoretical Foundation &amp; Open Spec</sub><br /><br />
+      <sub>The plain-text workflow contract and bounded time-decaying routing specification (<code>trails.log</code> + <code>run.yaml</code>) that inspired NeedleVox's lightweight long-term memory design.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/hooosberg/tedcub">
+        <img src="https://raw.githubusercontent.com/hooosberg/tedcub/main/docs/assets/tedcub-icon.png" alt="Tedcub" width="72" height="72" />
+      </a><br />
+      <strong><a href="https://github.com/hooosberg/tedcub">Tedcub</a></strong><br />
+      <sub>Sibling Open-Source App · Desktop Chat OS</sub><br /><br />
+      <sub>Another app built on the same <code>SOP.md</code> philosophy — a local-first, 10-second BYO-AI desktop workbench with multi-agent task mindmaps and segmented long-term memory (pairs cleanly with NeedleVox's AI corpus optimization workflow).</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
