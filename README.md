@@ -59,6 +59,10 @@ Every download includes a **complete 30-day offline free trial**—no credit car
 
 ## Download & Verification (`v0.5.0` · Build `6`)
 
+- **Homebrew (recommended):**
+  ```bash
+  brew install --cask hooosberg/tap/needlevox
+  ```
 - **System Requirements:** macOS 26.0+ (Apple Silicon M1 / M2 / M3 / M4)
 - **Official Direct Download:** [https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg](https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg)
 - **GitHub Release Mirror:** [Releases v0.5.0](https://github.com/hooosberg/NeedleVox-App/releases/latest)

@@ -59,6 +59,10 @@
 
 ## 下载与校验（`v0.5.0` · Build `6`）
 
+- **Homebrew 一键安装（推荐）：**
+  ```bash
+  brew install --cask hooosberg/tap/needlevox
+  ```
 - **系统要求**：macOS 26.0+（Apple Silicon M1 / M2 / M3 / M4）
 - **官网高速直链**：[https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg](https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg)
 - **GitHub Release 镜像**：[Releases v0.5.0](https://github.com/hooosberg/NeedleVox-App/releases/latest)
