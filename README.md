@@ -19,6 +19,9 @@
   <a href="docs/README.zh-CN.md">简体中文</a>
 </p>
 
+> [!NOTE]
+> **Official Releases, Documentation & Issue Tracker (Closed-Source Software)**: This public repository hosts notarized macOS `.dmg` releases, product documentation, and issue tracking for **NeedleVox**. The native Swift application source code is proprietary and maintained privately.
+
 ---
 
 **NeedleVox** is an ultra-lightweight (**~3.2 MB** `.app`, **~3.6 MB** notarized `.dmg`, **~20 MB** idle / **~75–135 MB** active RAM) native Swift macOS voice input app engineered specifically for developers, writers, and **Vibe Coding** workflows on Apple Silicon Macs (M1/M2/M3/M4).

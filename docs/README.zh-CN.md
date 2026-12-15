@@ -19,6 +19,9 @@
   <a href="../README.md">English</a>
 </p>
 
+> [!NOTE]
+> **官方发布页、文档与问题反馈仓库（闭源商业软件）**：本公开仓库仅用于发布 **NeedleVox（轻声说）** 已苹果公证的 macOS `.dmg` 安装包、使用文档与 Issue 反馈，原生 Swift 应用源码为闭源私有维护。
+
 ---
 
 **轻声说 NeedleVox** 是一款仅 **~3.2 MB**（公证安装包 **~3.6 MB**、待机内存约 **~20 MB** / 活跃 **~75–135 MB**）的原生 Swift macOS 离线语音输入软件，专为 Apple Silicon（M1/M2/M3/M4）开发者与高频 AI 编程（Vibe Coding）人群打造。
