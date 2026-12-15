@@ -5,13 +5,14 @@
 <h1 align="center">轻声说 NeedleVox</h1>
 
 <p align="center">
-  <strong>专为 Vibe Coding 打造的 4.7 MB 原生离线 Mac 语音输入工具</strong><br />
+  <strong>专为 Vibe Coding 打造的 ~3.2 MB 原生离线 Mac 语音输入工具</strong><br />
   直连苹果端侧神经语音引擎 · 1 秒液态玻璃实时预览 · 三库分离惰性长期记忆 · 一次买断无订阅
 </p>
 
 <p align="center">
   <a href="https://needlevox.hooosberg.com/zh">中文官网</a> ·
-  <a href="https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg">下载 v0.5.0（3.7 MB 苹果公证 DMG）</a> ·
+  <a href="https://needlevox.hooosberg.com/zh/compare">2026 竞品横评</a> ·
+  <a href="https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg">下载 v0.5.3（~3.6 MB 苹果公证 DMG）</a> ·
   <a href="https://needlevox.hooosberg.com/zh/pricing">早鸟买断 $24.99</a> ·
   <a href="https://github.com/hooosberg/SOP.md">SOP.md 理论地基</a> ·
   <a href="https://github.com/hooosberg/tedcub">Tedcub</a> ·
@@ -20,11 +21,11 @@
 
 ---
 
-**轻声说 NeedleVox** 是一款仅 **4.7 MB**（公证安装包 **3.7 MB**、常驻内存仅 **~20 MB**）的原生 Swift macOS 离线语音输入软件，专为 Apple Silicon（M1/M2/M3/M4）开发者与高频 AI 编程（Vibe Coding）人群打造。
+**轻声说 NeedleVox** 是一款仅 **~3.2 MB**（公证安装包 **~3.6 MB**、待机内存约 **~20 MB** / 活跃 **~75–135 MB**）的原生 Swift macOS 离线语音输入软件，专为 Apple Silicon（M1/M2/M3/M4）开发者与高频 AI 编程（Vibe Coding）人群打造。
 
-传统本地 AI 语音软件动辄吞掉 1–3 GB 内存与十几个 GB 历史缓存，在写代码、跑编译、开 AI 代理时越用越卡；苹果自带听写虽然省内存，却会留下一堆“呃、嗯、那个”、结巴重复与认错的技术术语。**轻声说 NeedleVox 在体积、速度与准确率之间给出了极简平衡解**：
+传统本地大模型语音软件动辄需下载 0.5–3 GB 模型、推理占用 1–3 GB 内存，在写代码、跑编译、开 AI 代理时争夺宝贵统一内存；纯云端 Electron 语音工具年费高达 $144+ 且依赖全程联网；苹果自带听写虽然省内存，却会留下一堆“呃、嗯、那个”、结巴重复与认错的技术术语。**轻声说 NeedleVox 在体积、速度与准确率之间给出了极简平衡解**：
 
-- **零内置模型包袱（4.7 MB 体积 · ~20 MB 内存）**：直接调用苹果端侧神经语音架构，不跟 IDE、Docker 和本地开发服务抢占一丁点内存。
+- **零内置模型包袱（~3.2 MB 体积 · ~20 MB 待机内存）**：直接调用苹果端侧神经语音架构，不跟 IDE、Docker 和本地开发服务抢占宝贵内存。
 - **1 秒底部液态玻璃实时滚动预览 + 松手整段干净上屏**：按住快捷键（默认 `左 ⌥ Option`，双击支持免提连说）说话，底部深色液态玻璃胶囊 1 秒内实时滚动展示清洗后的最新文字，松手后整段一次性干净粘贴到任意输入框，且不污染系统剪贴板历史。
 - **毫秒级本地口语清洗**：本地零延迟过滤废话、语气词、结巴重复与个人口头禅，并实时执行多对一专业术语纠偏。
 - **三库分离惰性长期记忆（不塞本地大模型、不收月费）**：按语种在本地明文沉淀三个文件——`raw_corpus.txt`（原始语料）、`negative_corpus.json`（负向去杂规则）、`positive_corpus.json`（正向多对一专词映射），内置热度时间衰变分级与最近 20 版自动历史备份。每用一两周点一下**「复制 AI 优化提示词」**发给手边的 AI 智能体（Claude Code / Codex / Antigravity / Cursor），它直接原地帮你升级词库、软件热加载生效，越用越懂你的口音与专业黑话。
@@ -32,16 +33,21 @@
 
 ---
 
-## 核心横向对比
+## 2026 核心竞品实盘横向对比
 
-| 维度 | 苹果原生听写 | 重型本地 AI 语音软件（Whisper / Electron） | 云端订阅制语音输入 | **轻声说 NeedleVox（原生 Swift）** |
-|---|---|---|---|---|
-| **安装包与磁盘占用** | 系统内置 | 100 MB – 2+ GB（录音缓存易膨胀至十几 GB） | 150 MB+ | **4.7 MB（DMG 仅 3.7 MB）** |
-| **常驻运行内存** | 极低 | 1 GB – 3+ GB（与开发环境抢内存） | 300 MB – 1 GB | **~20 MB** |
-| **隐私与离线能力** | 部分依赖网络 | 本地但重度占盘 | 音频上传云端 | **100% 本地离线 · 零录音留存** |
-| **口语去废话与纠偏** | 无 | 本地大模型二次整理（慢且发热） | 云端 LLM（有网络延迟） | **< 1 毫秒本地规则引擎** |
-| **个人词库进化** | 无 | 手动维护或付费云同步 | 绑定云端订阅 | **三库分离惰性记忆 + 外部 AI 代理直改** |
-| **收费模式** | 免费 | $8–$15/月 或 $150–$250 | 永久月付订阅 | **30 天完整免费试用 · 早鸟 $24.99 买断** |
+*安装包体积实测自 2026 年官方 Apple Silicon 发行包（MiB）；内存、隐私与定价严格核对各产品公开文档，克制标注不做夸大。*
+
+| 产品 | 安装包与磁盘体积 | 内存占用 (RAM) | 隐私与音频流向 | 专属词库进化 | 收费方式 |
+|---|---|---|---|---|---|
+| **轻声说 NeedleVox（本品）** | **~3.2 MB 应用（DMG ~3.6 MB）** | **~20 MB 待机（活跃 ~75–135 MB）** | **100% 本机离线（免账号、0 录音留存）** | **明文三库 + 外接 AI 代理（20 版快照）** | **30 天完整试用 · 早鸟 $24.99 买断（3 台 Mac）** |
+| **macOS 系统自带听写** | 系统内置 | 按需调度（无常驻进程） | 端侧离线（新款 Apple 芯片） | 无自定义规则（保留口语废话） | 免费（系统内置） |
+| **Typeless** | ~215 MB DMG（Electron + Swift） | 数百 MB（Electron 多进程） | 云端实时处理（声明零留存，需联网） | 个人词典 + 风格自适应（需账号） | 免费限周词数 · $12/月(年付) 或 $30/月 · Ultra $200/月 |
+| **Wispr Flow** | ~320 MB DMG（Electron） | 数百 MB（Electron 多进程） | 云端实时处理（需联网；Pro 可关训练） | 个人词典（云端同步，需账号） | 免费限周额度 · $12/月(年付) 或 $15/月 |
+| **Superwhisper** | ~46 MB 压缩包 + 0.5–3 GB 模型 | 本地大模型推理 1–3 GB | 本地离线或云端可选 | 自定义词库 + 提示词模式 | 基础本地版免费 · $8.49/月、$84.99/年或 $249.99 买断 |
+| **VoiceInk** | ~40 MB DMG + 0.5–3 GB 模型 | 空载 ~150–300 MB；推理 0.8–2.5 GB | 100% 本地离线（可选云端 LLM） | 自定义词库 + 快捷替换（可选 LLM） | 7 天试用 · $25–$49 买断（1–3 台；GPL 开源） |
+| **闪电说（FlashSay）** | ~44 MB DMG + 本地语音模型 | 轻量待机百 MB 级；挂本地 LLM 另占数 GB | 本地语音优先 / 云端改写可选 | 个人词典、知识库与技能 | 免费 0.5h/月（可自接 Key）· Pro ¥19.9/月起（无买断） |
+
+完整多维度拆解见官网对比页：[https://needlevox.hooosberg.com/zh/compare](https://needlevox.hooosberg.com/zh/compare)
 
 ---
 
@@ -57,7 +63,7 @@
 
 ---
 
-## 下载与校验（`v0.5.0` · Build `6`）
+## 下载与校验（`v0.5.3` · Build `10`）
 
 - **Homebrew 一键安装（推荐）：**
   ```bash
@@ -65,18 +71,18 @@
   ```
 - **系统要求**：macOS 26.0+（Apple Silicon M1 / M2 / M3 / M4）
 - **官网高速直链**：[https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg](https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg)
-- **GitHub Release 镜像**：[Releases v0.5.0](https://github.com/hooosberg/NeedleVox-App/releases/latest)
+- **GitHub Release 镜像**：[Releases v0.5.3](https://github.com/hooosberg/NeedleVox-App/releases/latest)
 - **签名与公证**：已通过 Apple Developer ID（Hooosberg Studio）签名及苹果官方 Notary 公证装订
-- **SHA-256（`NeedleVox-0.5.0-6.dmg` · `3,900,340` 字节 / `3.72 MB`）**：
+- **SHA-256（`NeedleVox.dmg` · `3,729,873` 字节 / `~3.56 MiB`）**：
   ```text
-  39b8de86445c7345e5f4669efce2aa2ebd984d7ae95ec7fcf10330a314cdc7bf
+  f6ce90d1799e9f17bc05bbf977e3f115e2fa9d92ef14090b7ab3ae27d840f78a
   ```
 
 ---
 
 ## 基于 SOP.md 长期记忆哲学打造 · 理论地基与兄弟应用
 
-为什么 **轻声说 NeedleVox** 不塞 2 GB 本地大模型，只靠 **4.7 MB** 就能让个人词库越用越准？核心秘密在于它的**三库分离惰性长期记忆**直接脱胎于 **[SOP.md](https://github.com/hooosberg/SOP.md)** 的架构哲学——用人类可读的纯文本外置记忆、靠热/温/冷时间衰变过滤噪声，并按需交由你手边的外部 AI 代理原地进化。点击下方图标，直达这套长期记忆的理论源头与同源桌面工作台：
+为什么 **轻声说 NeedleVox** 不塞 2 GB 本地大模型，只靠 **~3.2 MB** 就能让个人词库越用越准？核心秘密在于它的**三库分离惰性长期记忆**直接脱胎于 **[SOP.md](https://github.com/hooosberg/SOP.md)** 的架构哲学——用人类可读的纯文本外置记忆、靠热/温/冷时间衰变过滤噪声，并按需交由你手边的外部 AI 代理原地进化。点击下方图标，直达这套长期记忆的理论源头与同源桌面工作台：
 
 <table>
   <tr>

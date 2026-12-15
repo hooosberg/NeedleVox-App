@@ -5,13 +5,14 @@
 <h1 align="center">NeedleVox (轻声说)</h1>
 
 <p align="center">
-  <strong>~4.7 MB Native macOS Offline Voice Input Built for Vibe Coding</strong><br />
+  <strong>~3.2 MB Native macOS Offline Voice Input Built for Vibe Coding</strong><br />
   Apple Neural Engine On-Device Speech · 1s Liquid Glass Preview · Lazy 3-Corpus Memory · Zero Subscriptions
 </p>
 
 <p align="center">
   <a href="https://needlevox.hooosberg.com/">Official Website</a> ·
-  <a href="https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg">Download v0.5.0 (3.7 MB Notarized DMG)</a> ·
+  <a href="https://needlevox.hooosberg.com/compare">2026 Comparison</a> ·
+  <a href="https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg">Download v0.5.3 (~3.6 MB Notarized DMG)</a> ·
   <a href="https://needlevox.hooosberg.com/pricing">Early Bird Lifetime ($24.99)</a> ·
   <a href="https://github.com/hooosberg/SOP.md">SOP.md Theory</a> ·
   <a href="https://github.com/hooosberg/tedcub">Tedcub</a> ·
@@ -20,11 +21,11 @@
 
 ---
 
-**NeedleVox** is an ultra-lightweight (**4.7 MB** `.app`, **3.7 MB** notarized `.dmg`, **~20 MB** RAM) native Swift macOS voice input app engineered specifically for developers, writers, and **Vibe Coding** workflows on Apple Silicon Macs (M1/M2/M3/M4).
+**NeedleVox** is an ultra-lightweight (**~3.2 MB** `.app`, **~3.6 MB** notarized `.dmg`, **~20 MB** idle / **~75–135 MB** active RAM) native Swift macOS voice input app engineered specifically for developers, writers, and **Vibe Coding** workflows on Apple Silicon Macs (M1/M2/M3/M4).
 
-Heavy local Whisper/LLM wrappers burn 1–3 GB of RAM and stall right when your IDE, Docker, and AI coding agents need memory most. Built-in macOS Dictation leaves raw filler words, stutters, and broken technical jargon untouched. **NeedleVox bridges the gap**:
+Heavy local Whisper/LLM wrappers require 0.5–3 GB model downloads and 1–3 GB of RAM right when your IDE, Docker, and AI coding agents need memory most; cloud Electron dictation tools charge $144+/year and require constant internet access. Built-in macOS Dictation leaves raw filler words, stutters, and broken technical jargon untouched. **NeedleVox bridges the gap**:
 
-- **Zero Bundled Gigabytes (~4.7 MB App · ~20 MB RAM):** Runs directly on Apple's on-device neural speech architecture—leaves your RAM free for Cursor, Xcode, Claude Code, Codex, and local dev servers.
+- **Zero Bundled Gigabytes (~3.2 MB App · ~20 MB Idle RAM):** Runs directly on Apple's on-device neural speech architecture—leaves your RAM free for Cursor, Xcode, Claude Code, Codex, and local dev servers.
 - **1-Second Live Liquid Glass Preview + Clean Single-Shot Paste:** Hold your shortcut (default `Left ⌥ Option`, or double-tap for hands-free) to watch your cleaned words roll smoothly inside a dark Liquid Glass capsule, then release for one crisp paste into any focused input—without polluting your clipboard history.
 - **Millisecond Real-Time Speech Cleaning:** Strips filler words, hesitations, stutters, and personal verbal tics while applying your multi-to-one technical vocabulary corrections instantaneously with zero network round-trips.
 - **Lazy 3-Corpus Slime-Mold Memory (Zero Built-In LLM Bloat):** Instead of embedding a heavy local model or charging monthly API fees, NeedleVox stores three plain-text local files per language (`raw_corpus.txt`, `negative_corpus.json`, `positive_corpus.json`) with automatic hot/warm/cold hit-decay scoring and 20-version history backups. Every couple of weeks, click **Copy AI Optimization Prompt** and paste it into your existing AI agent (Claude Code, Codex, Antigravity, Cursor)—your agent refines your rules directly on disk, and NeedleVox hot-reloads instantly.
@@ -32,16 +33,21 @@ Heavy local Whisper/LLM wrappers burn 1–3 GB of RAM and stall right when your 
 
 ---
 
-## Comparison: NeedleVox vs. Heavy Local AI Dictation & Built-in macOS
+## 2026 Honest Comparison: NeedleVox vs. Major Mac Voice Input Tools
 
-| Dimension | macOS Built-in Dictation | Heavy Local AI Wrappers (Whisper / Electron) | Cloud Voice Subscription Tools | **NeedleVox (Native Swift)** |
-|---|---|---|---|---|
-| **Installed App Size** | System built-in | 100 MB – 2+ GB (plus multi-GB model/history bloat) | 150 MB+ | **4.7 MB (`3.7 MB` DMG)** |
-| **Idle / Active Memory** | Low | 1 GB – 3+ GB RAM (fights your IDE) | 300 MB – 1 GB | **~20 MB RAM** |
-| **Offline & Privacy** | Partial | Local, heavy disk footprint | Uploads audio to cloud | **100% Local Offline · Zero Audio Saved** |
-| **Filler & Stutter Cleanup** | None | Heavy LLM post-pass (slow) | Cloud LLM (adds latency) | **< 1 ms Local Rule Engine** |
-| **Vocabulary Self-Evolution** | None | Manual lists or paid cloud sync | Cloud-locked | **Lazy 3-Corpus Memory + External AI Agent** |
-| **Pricing** | Free | $8–$15/mo or $150–$250 | $8–$15/mo forever | **30-Day Full Trial · $24.99 Early Bird One-Time** |
+*Installer sizes measured directly from official 2026 Apple Silicon downloads (MiB); RAM, privacy, and pricing calibrated against public 2026 documentation.*
+
+| Product | App & Installer Size | Memory Footprint (RAM) | Privacy & Audio Routing | Personal Vocabulary Evolution | Pricing Model |
+|---|---|---|---|---|---|
+| **NeedleVox (This App)** | **~3.2 MB app (`~3.6 MB` DMG)** | **~20 MB idle (~75–135 MB active)** | **100% Local Offline (no account, 0 audio saved)** | **Plain-text 3-corpus + BYO AI agent (20 snapshots)** | **30-day full trial · $24.99 Early Bird (3 Macs)** |
+| **macOS Built-in Dictation** | Built into macOS | On-demand (no idle daemon) | On-device (modern Apple Silicon) | No custom rules (keeps raw fillers) | Free (built-in) |
+| **Typeless** | ~215 MB DMG (Electron + Swift) | Hundreds of MB (Electron) | Cloud real-time (zero-retention policy; online only) | Personal dictionary & tone sync (account) | Limited free tier · $12/mo yrly or $30/mo · $200 Ultra |
+| **Wispr Flow** | ~320 MB DMG (Electron) | Hundreds of MB (Electron) | Cloud real-time (online; opt-out training on Pro) | Cloud-synced dictionary (account) | Limited free tier · $12/mo yrly or $15/mo |
+| **Superwhisper** | ~46 MB zip + 0.5–3 GB models | 1–3 GB w/ local models | Local offline or optional cloud | Custom vocabulary & prompt modes | Free local tier · $8.49/mo, $84.99/yr, or $249.99 |
+| **VoiceInk** | ~40 MB DMG + 0.5–3 GB models | ~150–300 MB idle; 0.8–2.5 GB local | 100% local offline (optional cloud LLM) | Custom words & replacements (opt. LLM) | 7-day trial · $25–$49 one-time (1–3 Macs; GPL OSS) |
+| **FlashSay (闪电说)** | ~44 MB DMG + local speech model | ~100+ MB idle; GBs w/ local LLM | Local-first speech / optional cloud LLM | Personal dictionary, knowledge base & skills | Free 0.5h/mo (BYO-key) · Pro from ¥19.9/mo |
+
+Full localized breakdown: [https://needlevox.hooosberg.com/compare](https://needlevox.hooosberg.com/compare)
 
 ---
 
@@ -57,7 +63,7 @@ Every download includes a **complete 30-day offline free trial**—no credit car
 
 ---
 
-## Download & Verification (`v0.5.0` · Build `6`)
+## Download & Verification (`v0.5.3` · Build `10`)
 
 - **Homebrew (recommended):**
   ```bash
@@ -65,18 +71,18 @@ Every download includes a **complete 30-day offline free trial**—no credit car
   ```
 - **System Requirements:** macOS 26.0+ (Apple Silicon M1 / M2 / M3 / M4)
 - **Official Direct Download:** [https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg](https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg)
-- **GitHub Release Mirror:** [Releases v0.5.0](https://github.com/hooosberg/NeedleVox-App/releases/latest)
+- **GitHub Release Mirror:** [Releases v0.5.3](https://github.com/hooosberg/NeedleVox-App/releases/latest)
 - **Signing & Notarization:** Signed with Apple Developer ID (Hooosberg Studio) and notarized + stapled by Apple
-- **SHA-256 (`NeedleVox-0.5.0-6.dmg` · `3,900,340` bytes / `3.72 MB`):**
+- **SHA-256 (`NeedleVox.dmg` · `3,729,873` bytes / `~3.56 MiB`):**
   ```text
-  39b8de86445c7345e5f4669efce2aa2ebd984d7ae95ec7fcf10330a314cdc7bf
+  f6ce90d1799e9f17bc05bbf977e3f115e2fa9d92ef14090b7ab3ae27d840f78a
   ```
 
 ---
 
 ## Powered by SOP.md Long-Term Memory · Companion Ecosystem
 
-How does NeedleVox evolve your personal technical vocabulary in **4.7 MB** without bundling a 2 GB local LLM? Its **Lazy 3-Corpus Slime-Mold Memory** is a direct real-world implementation of **[SOP.md](https://github.com/hooosberg/SOP.md)** — storing memory as inspectable plain-text files on disk, pruning stale noise through time-decay scoring, and letting your existing AI agent refine rules on demand. Click an icon below to visit the theoretical foundation or its sibling desktop workbench:
+How does NeedleVox evolve your personal technical vocabulary in **~3.2 MB** without bundling a 2 GB local LLM? Its **Lazy 3-Corpus Slime-Mold Memory** is a direct real-world implementation of **[SOP.md](https://github.com/hooosberg/SOP.md)** — storing memory as inspectable plain-text files on disk, pruning stale noise through time-decay scoring, and letting your existing AI agent refine rules on demand. Click an icon below to visit the theoretical foundation or its sibling desktop workbench:
 
 <table>
   <tr>
